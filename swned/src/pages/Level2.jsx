@@ -62,6 +62,7 @@ function Logs(){
 }
 
 function Input(){
+  const the_pass = "CTF{Tatakae}"
 
   const navigate = useNavigate();
   const [okay, setOk] = useState("");
@@ -72,24 +73,11 @@ function Input(){
 
     console.log(pass)
 
-    try{
-      const response = await fetch('http://localhost:5000/api/level2', {
-        method: 'POST',
-        headers: {
-          'Content-Type': 'application/json'
-        },
-        body: JSON.stringify({ pass: pass })
-      })
-
-      if (!response.ok){
-        setOk("That did not do the trick")
-        return;
-      }
-
-      navigate('/iknowaspot')
+    if(pass === the_pass){
+      navigate('/iknowaspot');
     }
-    catch (err) {
-      console.log("ahem", err)
+    else{
+      setOk('Did not do the trick, try something else');
     }
   }
 

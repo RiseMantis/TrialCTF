@@ -27,6 +27,10 @@ function Writeup(){
 
 function Poem(){
 
+  const king_name = "Billie Jean";
+  const king_gem = "Ruby";
+  const king_flavour = "Caramelised Ganache";
+
   const [ok, setOk] = useState("");
 
   const navigate = useNavigate();
@@ -43,24 +47,11 @@ function Poem(){
 
     console.log({ name: name, gem: gem, flavour: flavour })
 
-    try{
-      const response = await fetch('http://localhost:5000/api/level1', {
-        method: 'POST',
-        headers: {
-          'Content-Type': 'application/json'
-        },
-        body: JSON.stringify({ name: name, gem: gem, flavour: flavour })
-      })
-
-      if (!response.ok){
-        setOk("Did not work? Lets try something else")
-        return;
-      }
-
+    if (name === king_name && flavour === king_flavour && gem===king_gem){
       navigate('/thesecondlevelmeowdontguessurlsnow')
     }
-    catch (err) {
-      console.log("ahem", err)
+    else{
+      setOk('Not the right poem, lets try again')
     }
   }
 
