@@ -1,0 +1,33 @@
+:root{
+  overflow: hidden;
+}
+
+html, body, #root {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+}
+
+.page-wrapper {
+  min-height: 100vh;
+  width: 100%;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.home-bg{
+  background-image: url('https://i.ibb.co/5gCc6d0Q/kuchtoh.png');
+}
+
+.lev1-bg{
+  background-image: url("https://i.ibb.co/vxJkjBNn/meowsopotamia.png");
+}
+
+.lev2-bg{
+  background-image: url("https://i.ibb.co/MkNzkVJr/lev2Room.png");
+}
+
+.lev3-bg{
+  background-image: url("https://i.ibb.co/F4QnG3nc/altar.png");
+}

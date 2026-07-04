@@ -1,0 +1,31 @@
+@import url('https://fonts.googleapis.com/css2?family=Iceberg&display=swap');
+
+#welcome{
+  height: 100vh;
+  width: 100vw;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+
+  font-size: larger;
+
+  font-family: Iceberg, sans-serif;
+
+  color: rgb(172, 114, 114);
+}
+
+.o{
+  width: 100vw;
+  height: 30px;
+  text-align: center;
+}
+
+#secrets{
+  cursor: pointer;
+  transition: all 1s ease;
+}
+
+#secrets:hover{
+  color: white;
+}

@@ -1,0 +1,84 @@
+@import url('https://fonts.googleapis.com/css2?family=Iceberg&display=swap');
+
+#back{
+  height: 100vh;
+  background-color: rgba(0, 0, 0, 0.5);
+  box-shadow: 0 0 20px 5px rgba(0, 0, 0, 0.6);
+}
+
+#logbook{
+  position: absolute;
+  background-color: beige;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+
+  align-items: center;
+
+  height: 500px;
+  width: 300px;
+
+  right: 8%;
+  top: 200px;
+
+  filter: drop-shadow(0px 0px 10px white);
+
+  animation: rollup 2s ease;
+}
+
+@keyframes rollup {
+  from{
+    transform: scaleY(0.3);
+  }
+  to{
+    transform: scaleY(1);
+  }
+}
+
+.log{
+ text-decoration: none;
+ color: red; 
+ font-weight: 600;
+ filter: drop-shadow(0px 0px 2px rgb(242, 176, 176));
+
+ transition: all 0.4s ease-out;
+}
+
+.log:hover{
+  transform: scale(1.2);
+}
+
+#writeup{
+  font-size: x-large;
+  display: flex;
+  height: 100vh;
+  width: 61.5vw;
+  align-items: center;
+  flex-direction: column;
+  justify-content: center;
+
+  background-color: rgba(0, 0, 0, 0.5);
+
+ 
+  color: rgb(114, 205, 255);
+}
+
+#log-btn{
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 1s ease;
+  color: white;
+}
+
+#log-btn:hover{
+  color: rgb(255, 0, 0);
+}
+
+#inp{
+  padding: 20px;
+}
+
+#pass{
+  width: 300px;
+  text-align: center;
+}

@@ -1,0 +1,48 @@
+@import url('https://fonts.googleapis.com/css2?family=Iceberg&display=swap');
+
+#lev1{ 
+  height: 100vh;
+  width: 100vw;
+
+  color: rgb(17, 255, 0);
+
+  font-family: Iceberg, sans-serif;
+
+  filter: drop-shadow(0px 0px 10px black);
+
+  display: flex;
+  flex-direction: column;
+
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+
+  gap: 30px;
+}
+
+#back{
+  padding: 5px;
+  height: max-content;
+  background-color: rgba(0, 0, 0, 0.5);
+  box-shadow: 0 0 20px 5px rgba(0, 0, 0, 0.6);
+}
+
+#poem{
+  display: flex;
+  flex-direction: column;
+
+  color: rgb(255, 170, 219);
+
+  font-size: 1.5em;
+
+  align-items: center;
+}
+
+.line{
+  display: flex;
+}
+
+#note{
+  color: rgb(17, 255, 0);
+  font-style: none;
+}
